@@ -1,0 +1,33 @@
+﻿# Build / deps
+**/node_modules/
+**/dist/
+**/target/
+**/.venv/
+**/__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs / runtime
+*.log
+logs/
+uploads/
+
+# Local tools
+.tools/
+
+# Docker local overrides
+docker-compose.override.yml
